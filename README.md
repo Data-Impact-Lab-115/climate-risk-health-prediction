@@ -21,4 +21,25 @@ The dataset contains mortality records matched to climate conditions at the loca
 
 Files: `train`, `test`, `data_dictionary`, and `climate_features_data_dictionary`.
 
+## Project structure
+```
+climate-risk-health-prediction/
+├── README.md
+├── .gitignore
+├── requirements.txt
+├── data/
+│   ├── raw/                  # train and test files (not tracked)
+│   ├── processed/            # cleaned data (not tracked)
+│   ├── external/             # extra datasets, if any
+│   ├── data_dictionary.csv
+│   ├── downloaded_climate_features_data_dictionary.csv
+│   └── README.md
+├── notebooks/                # analysis and modelling notebooks
+├── src/                      # reusable Python code
+├── reports/
+│   └── figures/              # charts for the final report
+└── docs/
+    └── project_description.docx
+```
+
 > **Data privacy:** The records include health information and exact locations. Raw data is not stored in this repository. Place `train` and `test` in `data/raw/` locally.

@@ -24,3 +24,6 @@ data/processed/
 .DS_Store
 Thumbs.db
 .vscode/
+
+!data/data_dictionary.*
+!data/downloaded_climate_features_data_dictionary.*
