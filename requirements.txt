@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+xarray
+geopandas
+netCDF4
+statsmodels
+jupyter
