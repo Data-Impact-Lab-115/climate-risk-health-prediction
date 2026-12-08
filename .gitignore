@@ -27,3 +27,9 @@ Thumbs.db
 
 !data/data_dictionary.*
 !data/downloaded_climate_features_data_dictionary.*
+
+# Extras from Mark-Gideon branch
+.pytest_cache/
+build/
+dist/
+*.parquet
