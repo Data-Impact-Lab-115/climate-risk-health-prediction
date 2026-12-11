@@ -1,7 +1,7 @@
 ## Overview
 This project develops an end-to-end machine learning solution that uses mortality records combined with local climate data (temperature and precipitation) to predict whether a death is **climate-sensitive**. It explores how climate conditions relate to mortality across locations and builds models to classify each record.
 
-## Main deliverable:
+## Main deliverable
  `notebooks/Climate_risk_health_prediction.ipynb` contains the full analysis, modelling and results. `supporting_analysis/01_end_to_end_analysis_and_modeling.ipynb` is supporting analysis that needs the `src/` code and the data files in `data/raw/`. It is not required to reproduce the main results, and its first cell may stop at the input-validation step on some copies of the data (known issue).
 
 ## Goals
